@@ -12,6 +12,7 @@ One folder per app, each with a `privacy.html`:
 | Wildlife Flashback | `wildlife-flashback/privacy.html` | https://nikhilfuge.github.io/apps-legal/wildlife-flashback/privacy.html |
 | Printly: Receipt & Label Print | `printly/privacy.html` | https://nikhilfuge.github.io/apps-legal/printly/privacy.html |
 | DailyThoughts: Reflect & Journal | `daily-thoughts/privacy.html` | https://nikhilfuge.github.io/apps-legal/daily-thoughts/privacy.html |
+| MessageMind | `messagemind/privacy.html` | https://nikhilfuge.github.io/apps-legal/messagemind/privacy.html |
 
 ## Adding an app
 
