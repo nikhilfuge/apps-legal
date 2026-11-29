@@ -15,6 +15,12 @@ One folder per app, each with a `privacy.html`:
 | MessageMind | `messagemind/privacy.html` | https://nikhilfuge.github.io/apps-legal/messagemind/privacy.html |
 | MeterWise | `meterwise/privacy.html` | https://nikhilfuge.github.io/apps-legal/meterwise/privacy.html |
 
+## Review files
+
+| App | File | Public URL | Purpose |
+|---|---|---|---|
+| MeterWise | `meterwise/review/sample-nem12.csv` | https://nikhilfuge.github.io/apps-legal/meterwise/review/sample-nem12.csv | Made-up smart meter data (fake NMI `MWREVIEW01`) for App Review testing |
+
 ## Adding an app
 
 1. Create a folder named after the app (lowercase, hyphenated), e.g. `my-app/`.
