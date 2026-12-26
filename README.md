@@ -15,6 +15,7 @@ One folder per app, each with a `privacy.html`:
 | MessageMind | `messagemind/privacy.html` | https://nikhilfuge.github.io/apps-legal/messagemind/privacy.html |
 | MeterWise | `meterwise/privacy.html` | https://nikhilfuge.github.io/apps-legal/meterwise/privacy.html |
 | Best Frame | `best-frame/privacy.html` | https://nikhilfuge.github.io/apps-legal/best-frame/privacy.html |
+| MacMotion: Wildlife Video | `macmotion/privacy.html` | https://nikhilfuge.github.io/apps-legal/macmotion/privacy.html |
 
 ## Review files
 
